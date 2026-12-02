@@ -6,6 +6,12 @@ Use it for posts you own or have permission to share. Insta Grab does not log in
 
 It is built for a screen reader: one labeled text box, buttons that work from the keyboard, a visible focus ring, large text, high contrast, and a live region that announces the result.
 
+## Open it
+
+A public copy is at [https://fleet-draco-4kqw5w7.tmp.now](https://fleet-draco-4kqw5w7.tmp.now).
+
+That address works in Safari on an iPad. It was deployed without a Vercel login, so it expires about one hour after 02:59 UTC on 2 December 2026 unless the deployment is claimed in Vercel. For an address that stays up, follow the numbered steps under “Put it on the internet”.
+
 ## Run it on this computer
 
 One command, from this folder:
