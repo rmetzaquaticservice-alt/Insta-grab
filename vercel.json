@@ -1,0 +1,10 @@
+{
+  "framework": "flask",
+  "fluid": true,
+  "functions": {
+    "app.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{tests/**,__pycache__/**,**/*.pyc,.venv/**}"
+    }
+  }
+}
