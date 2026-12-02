@@ -36,7 +36,7 @@ The simplest free host for this app is [Vercel](https://vercel.com). The Hobby p
 6. When the deploy finishes, open the `*.vercel.app` address. That address is the app. It works in Safari on an iPad.
 7. If a later visit shows a Vercel login wall, open the project, go to **Settings**, then **Deployment Protection**, and turn protection off for production. The page has to be public so it can be opened without a Vercel account.
 
-The app reads the port from the `PORT` environment variable, which Vercel sets for you.
+The app reads the port from the `PORT` environment variable, which Vercel sets for you. A fetch or zip that runs longer than 60 seconds will stop. After you deploy from a signed-in Hobby project, you can raise `maxDuration` in `vercel.json` up to 300.
 
 A Docker host works too. The included `Dockerfile` starts the same app:
 
